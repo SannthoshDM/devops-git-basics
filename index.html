@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Page</title>
+</head>
+<body>
+    <h1>Hello, World!</h1>
+    <p>Count: <span id="count">0</span></p>
+    <button id="count-button" type="button">Count</button>
+
+    <script>
+        let count = 0;
+        const countDisplay = document.getElementById("count");
+
+        document.getElementById("count-button").addEventListener("click", () => {
+            countDisplay.textContent = ++count;
+        });
+    </script>
+</body>
+</html>
